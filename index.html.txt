@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JR Alcohol Shop</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      background: url("images/background.jpg") no-repeat center center/cover;
+      font-family: Arial, sans-serif;
+      color: #fff;
+      text-align: center;
+    }
+
+    .logo {
+      width: 200px;
+      margin-bottom: 20px;
+    }
+
+    .info {
+      margin: 10px 0;
+      font-size: 18px;
+      text-shadow: 1px 1px 3px #000;
+    }
+
+    .enter-btn {
+      margin-top: 20px;
+      padding: 12px 25px;
+      font-size: 18px;
+      background-color: #fdd835;
+      color: #000;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .enter-btn:hover {
+      background-color: #ffeb3b;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <!-- Logo -->
+  <img src="images/logo.png" alt="JR Alcohol Shop Logo" class="logo">
+
+  <!-- Info -->
+  <div class="info">📍 Tripoli, Lebanon</div>
+  <div class="info">📞 +961 70 123 456</div>
+
+  <!-- ENTER Button -->
+  <a href="shop.html" class="enter-btn">ENTER</a>
+</body>
+</html>
